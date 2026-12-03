@@ -30,9 +30,6 @@ The system models the transport and rectification of rectangular ceramic slabs (
 
 Repository relativa al progetto di simulazione su una linea di rettifica di lastre ceramiche (160x320 cm) per il corso di **Optimization Methods for Data-Driven Engineering Processes** (Gruppo 07), che integra le specifiche della traccia d'esame con l'implementazione e le analisi di sensitività riportate nel report.
 
-* **Autori:** Antonio Iodice, Lilian Garcenot
-* **Contesto Accademico:** Laurea Magistrale in Digital Automation Engineering
-
 ## Panoramica del Progetto e Perimetro
 Il sistema modella la movimentazione e la rettifica di lastre ceramiche rettangolari (160x320 cm) stoccate a magazzino (`U = 45` unità di carico/piattaforme da `L1 = 10` lastre ciascuna) e trasferite verso l'ingresso linea tramite una flotta di AGV (`V = 3` nella configurazione base):
 * **Processo da Traccia:** Movimentazione da magazzino e area `AGV Home` fino all'ingresso linea, scaricamento sequenziale delle lastre sul trasportatore, prima squadratura (`M1`, lato lungo), rotazione a 90 gradi (`R = 2.5 rpm`) e seconda squadratura (`M2`, lato corto), con rilevazione di durata della simulazione, tempo medio di ciclo e tempo medio sul trasportatore (escludendo i tempi di lavorazione alle macchine).
