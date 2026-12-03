@@ -1,4 +1,4 @@
-# Ceramic-Slabs-Grinding-Line-
+# Ceramic-Slabs-Grinding-Line
 AnyLogic discrete-event simulation of a 160x320 cm ceramic slabs grinding line with AGV fleets, M1/M2 stations, and rotation. Sensitivity analysis on batch size L1, distances, and fleet sizing across problem statement and report.
 
 # AnyLogic-Ceramic-Slabs-Grinding-Line / Simulazione Linea Rettifica Lastre Ceramiche
